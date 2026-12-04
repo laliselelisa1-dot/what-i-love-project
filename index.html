@@ -4,10 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>What I Love | Home</title>
+    <link rel="stylesheet" href="./styles/index.css"/>
 </head>
 <body>
 
     <header>
+        <div class="logo">
+            <img src="./images/logo.jpg" alt="logo"/>
+        </div>
+        <div class="site-name">My Little World of Books</div>
         <div>
             <nav>
                  <a href="index.html">Home</a>
@@ -17,42 +22,59 @@
             </nav>
         </div>
     </header>
-    <section>
+    <section class="welcome">
         <!-- welcome section -->
-<div>
-    <h1>What I Love</h1>
-    <h2>Welcome to My Little World of Books</h2>
-</div>
-<div>
-    <p>Every book has a story, and every story leaves something behind.</p>
+<div class="Welcome-content">
+    <h1>Welcome to My Little World of Books</h1>
+    <p class="quote">Every book has a story, and every story leaves something behind.</p>
 
 <p>Welcome to my personal book corner, a place where I share the Ethiopian books I have read, the authors who inspire me, and the stories that have stayed in my heart.</p>
 
 <p> Take a look around and discover the world of books through my eyes</p>
-</div>
-<div>
-<a href="gallery.html">Read More</a>
+<a href="gallery.html" class="explore-btn" >Explore Books</a>
 </div>
     </section>
-    <section>
-        <div>
-            <h2>My Favorite Books</h2>
-        </div>
-        <div>
+    <!-- favorite books section -->
+    <section class="favorite-books">
+        <h2>My Favorite Books</h2>
+        <div class="grid-container">
+        <div class="griditems">
             <img src="./images/yete kolefebet kulf.jpg" alt="yete kolefebet kulf"/>
             <h3>Yete Kolefebet Kulf</h3>
             <p>A book whose characters and ideas stayed with me</p>
+            <button class="book-btn">Read More</button>
         </div>
-        <div>
+        <div class="griditems">
             <img src="./images/ke eletat gmash ken.jpg" alt="Ke eletat gmash ken"/>
             <h3>Ke Eletat Gmash Ken</h3>
             <p>Stories that captured my heart</p>
+            <button class="book-btn">Read More</button>
         </div>
-        <div>
+        <div class="griditems">
             <img src="./images/Dertogada.jpg" alt="Dertogada"/>
             <h3>Dertogada</h3>
             <p>A captivating story that keeps you turning the pages </p>
+            <button class="book-btn">Read More</button>
+        </div>
         </div>
     </section>
+<footer>
+    <div class="footer">
+
+        <h2>My Little World of Books</h2>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 My Little World of Books. All rights reserved.
+        </p>
+
+    </div>
+</footer>
 </body>
 </html>
