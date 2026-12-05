@@ -92,6 +92,19 @@ nav a:hover {
 .griditem p{
     color: #795578;
 }
+.rating {
+    color: #D6A23A;
+    font-size: 20px;
+    margin: 10px 0;
+    letter-spacing: 3px;
+}
+
+.rating span {
+    color: #795578;
+    font-size: 14px;
+    letter-spacing: 0;
+    margin-left: 5px;
+}
 footer {
     background-color: #421B4A;
     color: white;
@@ -119,25 +132,8 @@ footer {
 .footer-links a:hover {
     color: #DCC0E7;
 }
-/* .rating {
-    color: #C18B35;
-    font-size: 20px;
-    margin: 10px 0;
-    letter-spacing: 3px;
-} */
- .rating {
-    color: #D6A23A;
-    font-size: 20px;
-    margin: 10px 0;
-    letter-spacing: 3px;
-}
 
-.rating span {
-    color: #795578;
-    font-size: 14px;
-    letter-spacing: 0;
-    margin-left: 5px;
-}
+ 
 
 .copyright {
     border-top: 1px solid #8D6994;

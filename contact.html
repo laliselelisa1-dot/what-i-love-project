@@ -4,9 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="./styles/contact.css"/>
 </head>
 <body>
     <header>
+         <div class="logo">
+            <img src="./images/logo.jpg" alt="logo"/>
+        </div>
+        <div class="site-name">My Little World of Books</div>
         <div>
             <nav>
                  <a href="index.html">Home</a>
@@ -16,6 +21,102 @@
             </nav>
         </div>
     </header>
+    <section>
+        <div>
+        <h1>Get in Touch</h1>
+        <p>I would love to hear from you! Have a favorite book,a recommendation,or a tought to share?
+            Feel free to reach out
+        </p>
+     </div>
+<form>
+            <div>
+<!-- Input field for the visitor's name -->
+<label for="FullName">Full Name</label>
+<input type="text" id="FullName" name="FullName" placeholder="Your name" required>
+<br>
+<label for="Email">Email Address</label>
+                <input type="email" id="Email" name="Email"
+                       placeholder="Your email address" required>
+                <br>
+<label for="Phone">Phone Number</label>
+<input type="tel" id="Phone" name="Phone" placeholder="Your number">
+<br>
+
+<label for="age">Age</label>
+<input type="number" id="age" name="age" placeholder="age" required>
+<br>
+<label for="message">Your Message</label>
+                <textarea id="message" name="message"
+                          rows="5" placeholder="Write your message here..."
+                          required></textarea>
+                <br>
+
+                <button type="submit">Send Message</button>
+<p>Connect with me:</p>
+
+        <a href="https://t.me/nehirmr" title="Visit my Telegram" target="_blank">Telegram</a>
+
+        <a href="https://github.com/laliselelisa1-dot" title="Visit my GitHub" target="_blank">GitHub</a>
+
+
+
+        </div>
+
+        </form>
+    </section>
+<!-- Book Recommendation Section -->
+
+<div class="recommend-book">
+
+    <h2>Know a Book I Should Read?</h2>
+
+    <p>
+        Have you read a book that you absolutely loved?
+        Share your recommendation with me!
+        I would love to discover new stories through you.
+    </p>
+
+    <form>
+        <div>
+            <label for="book-title">Book Title</label>
+            <input type="text" id="book-title" name="book-title"
+                   placeholder="Enter the book title" required>
+            <br>
+
+            <label for="author-name">Author's Name</label>
+            <input type="text" id="author-name" name="author-name"
+                   placeholder="Enter the author's name" required>
+            <br>
+
+            <label for="reason">Why Do You Recommend This Book?</label>
+            <textarea id="reason" name="reason" rows="5"
+                      placeholder="Tell me what makes this book special..."
+                      required></textarea>
+            <br>
+
+            <button type="submit">Submit Recommendation</button>
+        </div>
+    </form>
+
+</div>
+<footer>
+    <div class="footer">
+
+        <h2>My Little World of Books</h2>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 My Little World of Books. All rights reserved.
+        </p>
+
+    </div>
+</footer>
     
 </body>
 </html>
